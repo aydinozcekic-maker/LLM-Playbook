@@ -1,0 +1,3 @@
+system_name,business_owner,technical_owner,purpose,user_groups,affected_people,model_or_vendor,data_inputs,personal_data_categories,markets,risk_rating,approval_status,launch_date,next_review_date,known_limitations,monitoring_owner,incident_contact
+Example internal drafting assistant,Head of Operations,AI Platform Lead,Draft internal documents,Employees,Employees,Approved LLM API,User prompts and approved knowledge base,Employee names and work content,UK and EU,Medium,Pending,,,,,
+
